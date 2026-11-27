@@ -4,6 +4,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/thiago-rodrigues-30b54717b/"><img src="https://img.shields.io/badge/LinkedIn-Thiago%20Rodrigues-0A66C2?logo=linkedin&logoColor=white"></a>
   <img src="https://img.shields.io/badge/Rio%20de%20Janeiro-Brasil-1B2A41">
+  <img src="https://img.shields.io/badge/Gest%C3%A3o%20Comercial-formado-1B2A41">
   <img src="https://img.shields.io/badge/Gest%C3%A3o%20de%20TI-em%20andamento-F5A623">
 </p>
 
@@ -11,7 +12,8 @@
 
 ### 🧭 Sobre mim
 
-- Estudante de **Gestão de TI**, com foco em **Análise de Dados para Inteligência Comercial**.
+- Formado em **Gestão Comercial** e estudante de **Gestão de TI**, com foco em **Análise de Dados para Inteligência Comercial**.
+- Uno visão de negócio e vendas com dados: entendo o processo comercial por dentro e traduzo números em ação.
 - Transformo dados de vendas, funil e clientes em **insights para decisão comercial**: conversão, canais, ciclo de venda e performance.
 - Experiência prática com **qualidade de dados, conciliações e melhoria de processos** no setor de energia.
 
