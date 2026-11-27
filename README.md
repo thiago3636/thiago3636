@@ -34,7 +34,7 @@
 
 | Projeto | O que resolve | Stack |
 |---|---|---|
-| ☀️ [**Funil Comercial GD**](https://github.com/thiago3636/gd-sales-funnel-analytics) | Funil de vendas de energia solar + 8 testes de qualidade de dados no estilo auditoria | Python · pandas · Streamlit · SQL |
+| ☀️ [**Funil Comercial GD**](https://github.com/thiago3636/gd-sales-funnel-analytics) | Funil de vendas de energia solar + 8 testes de qualidade de dados · 🚀 [**app ao vivo**](https://funil-gd-thiago.streamlit.app/) | Python · pandas · Streamlit · SQL |
 | 📈 [**Product Analytics Lab**](https://github.com/thiago3636/product-analytics-lab) | Funil, coortes, retenção e anomalias de uso de um SaaS | SQL · DuckDB · Python · Streamlit |
 | 💰 [**Financial Reconciliation Engine**](https://github.com/thiago3636/financial-reconciliation-engine) | Conciliação ERP × Banco com regras de match, divergências e indicadores | Python · SQL · SQLite |
 | 📊 [**Excel Live Dashboard**](https://github.com/thiago3636/excel-live-dashboard) | Dashboard que atualiza sozinho ao salvar a planilha | Python · JavaScript |
