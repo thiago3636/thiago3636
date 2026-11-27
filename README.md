@@ -1,5 +1,5 @@
 <h1 align="center">Olá, eu sou o Thiago 👋</h1>
-<h3 align="center">Controles Internos → Análise de Dados</h3>
+<h3 align="center">Estudante de Gestão de TI · Análise de Dados para Inteligência Comercial</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/thiago-rodrigues-30b54717b/"><img src="https://img.shields.io/badge/LinkedIn-Thiago%20Rodrigues-0A66C2?logo=linkedin&logoColor=white"></a>
@@ -11,9 +11,9 @@
 
 ### 🧭 Sobre mim
 
-- Atuo em **Controles Internos no setor de energia**: conciliações, testes de controle, qualidade de dados e melhoria de processos.
-- Transformo dados operacionais e financeiros em **evidência para decisão**, com rastreabilidade de auditoria.
-- Estudante de **Gestão de TI**, construindo carreira em **Análise de Dados & Governança de Dados**.
+- Estudante de **Gestão de TI**, com foco em **Análise de Dados para Inteligência Comercial**.
+- Transformo dados de vendas, funil e clientes em **insights para decisão comercial**: conversão, canais, ciclo de venda e performance.
+- Experiência prática com **qualidade de dados, conciliações e melhoria de processos** no setor de energia.
 
 ### 🛠️ Stack
 
